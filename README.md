@@ -209,18 +209,6 @@ python -m pip install -r requirements.txt
 
 ---
 
-## 📎 Companion Notebook
-
-A companion Kaggle notebook can be linked here when published.
-
-Suggested companion flow:
-
-```text
-EDA → feature engineering → baseline modeling → dashboard handoff
-```
-
----
-
 ## 📄 License
 
 Apache License 2.0. See [LICENSE](LICENSE).
