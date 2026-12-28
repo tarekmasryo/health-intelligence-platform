@@ -123,7 +123,8 @@ GLOBAL_CSS = """<style>
     }
 
     .metric-value {
-        font-size: 3rem;
+        font-size: clamp(1.25rem, 2.2vw, 3rem);
+        white-space: nowrap;
         font-weight: 800;
         color: #ffffff;
         margin: 10px 0;
